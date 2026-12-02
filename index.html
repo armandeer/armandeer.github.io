@@ -1,0 +1,1109 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>短篇合集_精选短篇小说与影像合集_短篇类型分类与阅读指南</title>
+<meta name="description" content="短篇合集集中精选短篇小说、短剧与影像短片合集条目，收录类型分类、更新动态、深度解析与阅读顺序建议，适合想快速找到高质量短篇作品的读者与观众。">
+<meta name="keywords" content="短篇小说合集,短剧合集,影像短片,类型分类,阅读顺序">
+<style>
+:root{
+  --ink:#1b1a1f;
+  --ink-2:#3a3941;
+  --ink-3:#6b6a75;
+  --paper:#f6f3ee;
+  --panel:#ffffff;
+  --panel-2:#fbf9f5;
+  --line:#e2ddd4;
+  --line-2:#d3ccc0;
+  --accent:#b23a2e;
+  --accent-2:#e8b04b;
+  --accent-soft:#f7e7de;
+  --green:#2f6b5e;
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:0 1px 2px rgba(27,26,31,.05),0 8px 24px rgba(27,26,31,.06);
+  --shadow-sm:0 1px 2px rgba(27,26,31,.06);
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  --font-serif:"Songti SC","Noto Serif SC",Georgia,serif;
+  --sticky-h:104px;
+  --maxw:1320px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:var(--font);color:var(--ink);background:var(--paper);
+  line-height:1.7;-webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:700}
+p{margin:0 0 .9em}
+ul,ol{margin:0;padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;border-radius:4px}
+[id]{scroll-margin-top:calc(var(--sticky-h) + 14px)}
+
+/* ---------- 吸顶公告条 ---------- */
+.notice{
+  background:var(--ink);color:#f3efe8;font-size:13px;
+  padding:9px 20px;display:flex;gap:14px;align-items:center;justify-content:center;
+  flex-wrap:wrap;text-align:center;
+}
+.notice b{color:var(--accent-2);font-weight:700}
+.notice .dot{width:6px;height:6px;border-radius:50%;background:var(--accent-2);display:inline-block}
+
+/* ---------- 页头 ---------- */
+header.site{
+  position:sticky;top:0;z-index:60;background:rgba(246,243,238,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.head-in{
+  max-width:var(--maxw);margin:0 auto;padding:14px 24px;
+  display:flex;align-items:center;gap:28px;flex-wrap:wrap;
+}
+.brand{display:flex;align-items:center;gap:11px;flex-shrink:0}
+.brand-mark{width:40px;height:40px;flex-shrink:0}
+.brand-txt{display:flex;flex-direction:column;line-height:1.15}
+.brand-txt strong{font-size:19px;letter-spacing:.5px}
+.brand-txt span{font-size:11px;color:var(--ink-3);letter-spacing:2px;text-transform:uppercase}
+nav.main{display:flex;gap:4px;flex-wrap:wrap;flex:1;min-width:0}
+nav.main a{
+  font-size:14px;padding:7px 11px;border-radius:8px;color:var(--ink-2);
+  white-space:nowrap;transition:.15s;
+}
+nav.main a:hover{background:var(--accent-soft);color:var(--accent)}
+.head-cta{
+  font-size:13px;background:var(--accent);color:#fff;padding:9px 16px;
+  border-radius:999px;font-weight:600;white-space:nowrap;transition:.15s;
+}
+.head-cta:hover{background:#962d23}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  max-width:var(--maxw);margin:0 auto;padding:44px 24px 40px;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;
+}
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:1.5px;
+  color:var(--accent);background:var(--accent-soft);padding:5px 13px;border-radius:999px;
+  font-weight:600;margin-bottom:18px;
+}
+h1.hero-title{
+  font-family:var(--font-serif);font-size:clamp(38px,5.2vw,60px);
+  letter-spacing:2px;line-height:1.12;margin-bottom:18px;
+}
+.hero-desc{font-size:16px;color:var(--ink-2);max-width:540px;margin-bottom:26px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.btn{
+  display:inline-flex;align-items:center;gap:7px;font-size:14.5px;font-weight:600;
+  padding:12px 22px;border-radius:10px;border:1px solid transparent;cursor:pointer;
+  transition:.15s;font-family:inherit;
+}
+.btn-solid{background:var(--ink);color:#fff}
+.btn-solid:hover{background:#000}
+.btn-ghost{background:transparent;border-color:var(--line-2);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+.hero-stats{display:flex;gap:32px;flex-wrap:wrap}
+.hero-stats div{display:flex;flex-direction:column}
+.hero-stats b{font-size:24px;font-family:var(--font-serif);color:var(--accent)}
+.hero-stats span{font-size:12.5px;color:var(--ink-3);letter-spacing:.5px}
+
+/* 首屏视觉：叠册构图 */
+.hero-art{position:relative;height:400px}
+.stack{position:absolute;border-radius:10px;box-shadow:var(--shadow);overflow:hidden}
+.stack-1{width:56%;height:78%;top:0;left:6%;transform:rotate(-4deg);z-index:3}
+.stack-2{width:50%;height:70%;top:8%;right:4%;transform:rotate(5deg);z-index:2}
+.stack-3{width:46%;height:58%;bottom:0;left:26%;transform:rotate(-1deg);z-index:4}
+.stack img{width:100%;height:100%;object-fit:cover}
+.stack::after{
+  content:attr(data-label);position:absolute;left:0;right:0;bottom:0;
+  background:linear-gradient(transparent,rgba(20,18,24,.86));color:#fff;
+  font-size:12.5px;padding:26px 12px 10px;letter-spacing:.5px;
+}
+.hero-art .badge{
+  position:absolute;right:0;bottom:14%;z-index:5;background:var(--accent-2);color:#2b2118;
+  font-size:12px;font-weight:700;padding:7px 13px;border-radius:999px;
+  box-shadow:var(--shadow);transform:rotate(3deg);
+}
+
+/* ---------- 布局：左侧单栏 ---------- */
+.layout{
+  max-width:var(--maxw);margin:0 auto;padding:0 24px 60px;
+  display:grid;grid-template-columns:224px minmax(0,1fr);gap:40px;align-items:start;
+}
+aside.channels{position:sticky;top:calc(var(--sticky-h) + 16px)}
+.ch-panel{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px 16px;box-shadow:var(--shadow-sm);
+}
+.ch-title{font-size:12px;letter-spacing:2px;color:var(--ink-3);margin-bottom:12px;font-weight:700}
+.ch-list li a{
+  display:flex;justify-content:space-between;align-items:center;gap:8px;
+  padding:8px 10px;border-radius:8px;font-size:14px;color:var(--ink-2);transition:.15s;
+}
+.ch-list li a:hover{background:var(--accent-soft);color:var(--accent)}
+.ch-list li a em{font-style:normal;font-size:11.5px;color:var(--ink-3)}
+.ch-note{
+  margin-top:16px;padding-top:14px;border-top:1px dashed var(--line-2);
+  font-size:12.5px;color:var(--ink-3);line-height:1.65;
+}
+
+/* ---------- 主内容 ---------- */
+main{min-width:0}
+section.block{margin-bottom:52px}
+.block-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:20px;flex-wrap:wrap}
+.block-head h2{
+  font-family:var(--font-serif);font-size:26px;letter-spacing:1px;position:relative;padding-left:16px;
+}
+.block-head h2::before{
+  content:"";position:absolute;left:0;top:8px;bottom:4px;width:4px;
+  background:var(--accent);border-radius:2px;
+}
+.block-head .lead{font-size:13.5px;color:var(--ink-3);margin:0}
+.sec-more{font-size:13px;color:var(--accent);font-weight:600;white-space:nowrap}
+
+/* 概览 */
+.overview{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 28px;box-shadow:var(--shadow-sm);
+}
+.overview p{font-size:15px;color:var(--ink-2);line-height:1.85}
+.overview p:last-child{margin-bottom:0}
+.overview strong{color:var(--accent);font-weight:700}
+
+/* 精选卡片 */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(238px,1fr));gap:20px}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.18s;box-shadow:var(--shadow-sm);
+}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--line-2)}
+.card-cover{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--panel-2)}
+.card-cover img{width:100%;height:100%;object-fit:cover;transition:.3s}
+.card:hover .card-cover img{transform:scale(1.04)}
+.card-type{
+  position:absolute;top:10px;left:10px;background:rgba(27,26,31,.82);color:#fff;
+  font-size:11.5px;padding:3px 9px;border-radius:6px;letter-spacing:.5px;backdrop-filter:blur(4px);
+}
+.card-body{padding:15px 16px 16px;display:flex;flex-direction:column;gap:9px;flex:1}
+.card-body h3{font-size:16px;letter-spacing:.3px}
+.card-body .look{font-size:13px;color:var(--ink-3);line-height:1.65;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:5px}
+.tags span{
+  font-size:11px;color:var(--green);background:#eaf2ef;padding:2px 8px;border-radius:5px;
+  white-space:nowrap;
+}
+.card-meta{
+  display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--ink-3);
+  border-top:1px solid var(--line);padding-top:10px;
+}
+.card-meta b{color:var(--accent);font-weight:700;font-size:13px}
+
+/* 最新更新 列表 */
+.updates{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm)}
+.update-row{
+  display:grid;grid-template-columns:88px minmax(0,1fr) 92px;gap:16px;align-items:center;
+  padding:13px 20px;border-bottom:1px solid var(--line);transition:.15s;
+}
+.update-row:last-child{border-bottom:0}
+.update-row:hover{background:var(--panel-2)}
+.update-row .time{font-size:12px;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.update-row .u-main b{font-size:14.5px;font-weight:700;margin-right:8px}
+.update-row .u-main span{font-size:13px;color:var(--ink-3)}
+.update-row .u-tag{font-size:11.5px;text-align:right;color:var(--accent);background:var(--accent-soft);padding:3px 9px;border-radius:5px;justify-self:end;white-space:nowrap}
+
+/* 分类入口 */
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.cat{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:15px 16px;transition:.16s;display:flex;flex-direction:column;gap:4px;
+}
+.cat:hover{border-color:var(--accent);background:var(--accent-soft)}
+.cat b{font-size:15px}
+.cat span{font-size:12px;color:var(--ink-3);line-height:1.5}
+
+/* 深度解析 */
+.deep{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:32px 34px;box-shadow:var(--shadow-sm);
+}
+.deep h3{
+  font-family:var(--font-serif);font-size:19px;margin:26px 0 10px;padding-left:12px;
+  border-left:3px solid var(--accent-2);letter-spacing:.5px;
+}
+.deep h3:first-child{margin-top:0}
+.deep p{font-size:14.8px;color:var(--ink-2);line-height:1.9}
+.deep ul{margin:0 0 14px;padding-left:2px}
+.deep ul li{
+  font-size:14.5px;color:var(--ink-2);line-height:1.85;padding-left:20px;position:relative;margin-bottom:5px;
+}
+.deep ul li::before{
+  content:"";position:absolute;left:4px;top:11px;width:6px;height:6px;border-radius:50%;
+  background:var(--accent-2);
+}
+.pullquote{
+  border-left:4px solid var(--accent);background:var(--panel-2);padding:14px 20px;
+  font-size:14.5px;color:var(--ink-2);border-radius:0 var(--radius-sm) var(--radius-sm) 0;
+  margin:16px 0;font-family:var(--font-serif);
+}
+
+/* 体验路径 编号步骤 */
+.steps{counter-reset:step;display:grid;gap:14px}
+.step{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:18px 20px 18px 62px;position:relative;box-shadow:var(--shadow-sm);
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  position:absolute;left:18px;top:16px;font-family:var(--font-serif);font-size:22px;
+  color:var(--accent);font-weight:700;line-height:1;
+}
+.step b{display:block;font-size:15px;margin-bottom:5px}
+.step p{font-size:13.5px;color:var(--ink-3);margin:0;line-height:1.7}
+
+/* FAQ */
+.faq{display:grid;gap:10px}
+details{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:0 18px;transition:.15s;
+}
+details[open]{border-color:var(--line-2);box-shadow:var(--shadow-sm)}
+summary{
+  cursor:pointer;list-style:none;padding:15px 0;font-size:15px;font-weight:600;
+  display:flex;justify-content:space-between;align-items:center;gap:14px;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"+";font-size:20px;color:var(--accent);font-weight:400;line-height:1;flex-shrink:0;
+}
+details[open] summary::after{content:"−"}
+details p{font-size:14px;color:var(--ink-2);line-height:1.8;padding-bottom:16px;margin:0}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.cmt{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:15px 17px;box-shadow:var(--shadow-sm);
+}
+.cmt-top{display:flex;align-items:center;gap:9px;margin-bottom:8px}
+.avatar{
+  width:30px;height:30px;border-radius:50%;display:grid;place-items:center;
+  font-size:12.5px;font-weight:700;color:#fff;flex-shrink:0;
+}
+.cmt-top b{font-size:13.5px}
+.cmt-top time{font-size:11.5px;color:var(--ink-3);margin-left:auto;font-variant-numeric:tabular-nums}
+.cmt p{font-size:13.3px;color:var(--ink-2);line-height:1.75;margin:0}
+
+/* 资讯 */
+.news{display:grid;gap:0;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm)}
+.news-item{
+  display:grid;grid-template-columns:140px minmax(0,1fr);gap:18px;padding:16px 20px;
+  border-bottom:1px solid var(--line);transition:.15s;align-items:center;
+}
+.news-item:last-child{border-bottom:0}
+.news-item:hover{background:var(--panel-2)}
+.news-item img{width:140px;height:94px;border-radius:8px;object-fit:cover}
+.news-item h3{font-size:15px;margin-bottom:5px;line-height:1.45}
+.news-item p{font-size:13px;color:var(--ink-3);margin:0 0 6px;line-height:1.65}
+.news-item time{font-size:11.5px;color:var(--accent);font-variant-numeric:tabular-nums}
+
+/* 相关推荐 标签索引 */
+.rel-tags{display:flex;flex-wrap:wrap;gap:10px}
+.rel-tags a{
+  font-size:13.5px;background:var(--panel);border:1px solid var(--line);border-radius:999px;
+  padding:8px 16px;transition:.15s;color:var(--ink-2);
+}
+.rel-tags a:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+/* 榜单 + 时间线 */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.rank,.timeline{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px 22px 18px;box-shadow:var(--shadow-sm);
+}
+.rank li,.timeline li{
+  display:flex;gap:12px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:13.5px;
+}
+.rank li:last-child,.timeline li:last-child{border-bottom:0}
+.rank .no{
+  font-family:var(--font-serif);font-weight:700;color:var(--ink-3);width:22px;flex-shrink:0;
+}
+.rank li:nth-child(-n+3) .no{color:var(--accent)}
+.rank .r-name{flex:1;min-width:0;color:var(--ink-2)}
+.rank .r-val{color:var(--ink-3);font-size:12px;white-space:nowrap}
+.timeline .t-dot{
+  width:9px;height:9px;border-radius:50%;background:var(--accent-2);margin-top:7px;flex-shrink:0;
+}
+.timeline .t-body b{display:block;font-size:13.5px;margin-bottom:2px}
+.timeline .t-body span{font-size:12px;color:var(--ink-3)}
+
+/* 页尾 */
+footer.site{background:var(--ink);color:#cfcad2;margin-top:20px}
+.foot-in{max-width:var(--maxw);margin:0 auto;padding:48px 24px 26px}
+.foot-top{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:34px;margin-bottom:36px}
+.foot-brand .brand-txt strong{color:#fff}
+.foot-brand p{font-size:13px;line-height:1.8;color:#9c96a2;margin:14px 0 0;max-width:300px}
+.foot-col h4{font-size:13px;color:#fff;letter-spacing:1.5px;margin-bottom:13px}
+.foot-col a{display:block;font-size:13px;color:#9c96a2;padding:4px 0;transition:.15s}
+.foot-col a:hover{color:var(--accent-2)}
+.foot-bottom{
+  border-top:1px solid #34323b;padding-top:20px;display:flex;justify-content:space-between;
+  gap:16px;flex-wrap:wrap;font-size:12px;color:#7d7787;
+}
+
+/* 响应式 */
+@media(max-width:1024px){
+  .hero{grid-template-columns:1fr;gap:32px;padding-top:34px}
+  .hero-art{height:300px;max-width:460px}
+  .layout{grid-template-columns:1fr;gap:26px}
+  aside.channels{position:static}
+  .ch-list{display:flex;flex-wrap:wrap;gap:6px}
+  .ch-list li a{padding:7px 12px;border:1px solid var(--line);border-radius:999px}
+  .ch-list li a em{display:none}
+  .ch-note{display:none}
+  .two-col{grid-template-columns:1fr}
+  .foot-top{grid-template-columns:1fr 1fr}
+}
+@media(max-width:740px){
+  :root{--sticky-h:96px}
+  .head-in{padding:11px 16px;gap:12px}
+  .brand-txt strong{font-size:17px}
+  nav.main{order:3;flex-basis:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:2px;scrollbar-width:none}
+  nav.main::-webkit-scrollbar{display:none}
+  nav.main a{padding:6px 10px;font-size:13px}
+  .head-cta{font-size:12px;padding:7px 13px}
+  .hero{padding:26px 16px 30px}
+  .hero-art{height:250px}
+  .hero-stats{gap:22px}
+  .layout{padding:0 16px 44px}
+  .overview,.deep{padding:20px 18px}
+  .update-row{grid-template-columns:72px minmax(0,1fr);gap:10px}
+  .update-row .u-tag{grid-column:2;justify-self:start}
+  .news-item{grid-template-columns:1fr;gap:10px}
+  .news-item img{width:100%;height:150px}
+  .foot-top{grid-template-columns:1fr;gap:24px}
+  .cards{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="notice" role="status">
+  <span class="dot" aria-hidden="true"></span>
+  <span>11 月 25 日更新：<b>《雪线以南》短篇合集</b>新增 3 部、<b>「城市切片」单元</b>第 6 期上线</span>
+  <span class="dot" aria-hidden="true"></span>
+  <span>本周共收录 <b>12 部</b>新短篇与 4 部影像短片</span>
+</div>
+
+<!-- 页头 -->
+<header class="site">
+  <div class="head-in">
+    <a class="brand" href="/#top" aria-label="短篇合集 首页">
+      <svg class="brand-mark" viewBox="0 0 40 40" role="img" aria-label="短篇合集图形标志">
+        <rect x="3" y="7" width="12" height="26" rx="2" fill="#b23a2e"/>
+        <rect x="17" y="11" width="10" height="22" rx="2" fill="#e8b04b"/>
+        <rect x="29" y="5" width="8" height="28" rx="2" fill="#2f6b5e"/>
+        <path d="M3 33h34" stroke="#1b1a1f" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-txt">
+        <strong>短篇合集</strong>
+        <span>Short Fiction Archive</span>
+      </span>
+    </a>
+    <nav class="main" aria-label="主导航">
+      <a href="/#overview">领域概览</a>
+      <a href="/#featured">精选合集</a>
+      <a href="/#updates">最新更新</a>
+      <a href="/#categories">分类入口</a>
+      <a href="/#deep">深度解析</a>
+      <a href="/#guide">体验指南</a>
+      <a href="/#faq">常见问答</a>
+      <a href="/#comments">读者评论</a>
+      <a href="/#news">相关资讯</a>
+    </nav>
+    <a class="head-cta" href="/#featured">浏览本周精选</a>
+  </div>
+</header>
+
+<!-- 首屏 -->
+<section class="hero" id="top">
+  <div>
+    <span class="hero-kicker">短篇 · 合集 · 影像 · 文字</span>
+    <h1 class="hero-title">短篇合集</h1>
+    <p class="hero-desc">
+      收录短篇小说、短剧单元与影像短片的合集条目，按类型、篇幅与叙事密度整理。
+      这里告诉你每一部短篇具体写了什么、适合在什么状态下读、与同类作品相比差异在哪。
+    </p>
+    <div class="hero-actions">
+      <a class="btn btn-solid" href="/#featured">查看精选 9 部</a>
+      <a class="btn btn-ghost" href="/#guide">阅读顺序建议</a>
+    </div>
+    <div class="hero-stats">
+      <div><b>486</b><span>收录条目</span></div>
+      <div><b>32</b><span>类型分类</span></div>
+      <div><b>12</b><span>本周新增</span></div>
+      <div><b>4.6</b><span>平均评分</span></div>
+    </div>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+    <div class="stack stack-1" data-label="雪线以南 · 短篇合集">
+      <img src="https://picsum.photos/seed/duanpian-xueline12/400/600" width="400" height="600" alt="雪线以南短篇合集封面" loading="lazy">
+    </div>
+    <div class="stack stack-2" data-label="城市切片 · 影像单元">
+      <img src="https://picsum.photos/seed/duanpian-chengshi07/400/600" width="400" height="600" alt="城市切片影像单元封面" loading="lazy">
+    </div>
+    <div class="stack stack-3" data-label="午夜信箱 · 悬疑短篇">
+      <img src="https://picsum.photos/seed/duanpian-wuye23/400/600" width="400" height="600" alt="午夜信箱悬疑短篇集封面" loading="lazy">
+    </div>
+    <span class="badge">本周编辑推荐</span>
+  </div>
+</section>
+
+<!-- 主体：左侧频道 + 主内容 -->
+<div class="layout">
+
+  <aside class="channels" aria-label="频道索引">
+    <div class="ch-panel">
+      <div class="ch-title">频道索引</div>
+      <ul class="ch-list">
+        <li><a href="/#categories">悬疑推理 <em>62</em></a></li>
+        <li><a href="/#categories">都市切片 <em>54</em></a></li>
+        <li><a href="/#categories">科幻寓言 <em>41</em></a></li>
+        <li><a href="/#categories">乡土记忆 <em>38</em></a></li>
+        <li><a href="/#categories">女性书写 <em>47</em></a></li>
+        <li><a href="/#categories">影像短片 <em>35</em></a></li>
+        <li><a href="/#categories">短剧单元 <em>29</em></a></li>
+        <li><a href="/#categories">类型实验 <em>26</em></a></li>
+        <li><a href="/#categories">译介短篇 <em>31</em></a></li>
+        <li><a href="/#categories">青少年向 <em>22</em></a></li>
+      </ul>
+      <div class="ch-note">
+        按篇幅筛选：3000 字以内 118 部；3000—8000 字 204 部；影像 8—25 分钟 35 部。
+      </div>
+    </div>
+  </aside>
+
+  <main>
+
+    <!-- 1 领域概览 -->
+    <section class="block" id="overview">
+      <div class="block-head">
+        <h2>领域概览</h2>
+        <p class="lead">短篇这种体裁，究竟包含哪些方向</p>
+      </div>
+      <div class="overview">
+        <p>
+          短篇合集指的是一组篇幅有限、可以独立成立的作品集合。它既可能是文字短篇小说集，也可能是影像短片单元或短剧合集。
+          与长篇小说或连续剧不同，短篇的核心不是铺陈，而是在有限篇幅里完成一个完整的叙事闭环——一个转折、一个场景、一个人物的决定性瞬间。
+          也正因为篇幅短，合集的形式特别重要：单篇容易读散，合集通过主题、地域或风格把若干篇串成可比较的整体。
+        </p>
+        <p>
+          目前值得关注的方向大致有几类。<strong>悬疑推理短篇</strong>以谜题结构见长，读的是信息差与反转；
+          <strong>都市切片</strong>聚焦通勤、租房、加班这些具体生活场景，靠细节而不是情节取胜；
+          <strong>科幻寓言</strong>用一两千字设定一个思想实验，读完会留下一个需要慢慢消化的问题；
+          <strong>乡土记忆</strong>与<strong>女性书写</strong>更看重语言质地与情感层次，适合慢慢读。
+          影像方面，8—25 分钟的短片与三到五集的短剧单元正在成为主流形态，节奏更快，但同样讲究结尾的处理。
+        </p>
+        <p>
+          挑选时可以先看合集的组织逻辑：是以同一个主题收拢，还是以同一位作者的不同作品并列。
+          前者适合按兴趣挑类型，后者适合追踪某位创作者的风格演变。两种读法带来的体验差别很大。
+        </p>
+      </div>
+    </section>
+
+    <!-- 2 精选内容推荐 -->
+    <section class="block" id="featured">
+      <div class="block-head">
+        <h2>本周精选合集</h2>
+        <p class="lead">9 部可直接开始读或看的短篇合集</p>
+      </div>
+      <div class="cards">
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/duanpian-xueline12/400/300" width="400" height="300" alt="雪线以南短篇合集封面" loading="lazy">
+            <span class="card-type">乡土记忆</span>
+          </div>
+          <div class="card-body">
+            <h3>雪线以南</h3>
+            <div class="look">七篇以高原小镇为背景的短篇，写雪季封路后镇上人家的日常。语言克制，几乎不用形容词，靠对话推进。适合睡前一次读一两篇。</div>
+            <div class="tags"><span>高原题材</span><span>方言对白</span><span>家庭关系</span></div>
+            <div class="card-meta"><b>9.1</b><span>更新至第 7 篇 · 11-25</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/duanpian-wuye23/400/300" width="400" height="300" alt="午夜信箱悬疑短篇集封面" loading="lazy">
+            <span class="card-type">悬疑推理</span>
+          </div>
+          <div class="card-body">
+            <h3>午夜信箱</h3>
+            <div class="look">六篇以匿名信件为线索的推理短篇，每篇独立成案，最后一篇把前五篇的细节串起来。谜面干净，反转不靠巧合，适合喜欢公平推理的读者。</div>
+            <div class="tags"><span>本格推理</span><span>短篇连作</span><span>书信体</span></div>
+            <div class="card-meta"><b>8.8</b><span>全 6 篇完结 · 11-22</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/duanpian-chengshi07/400/300" width="400" height="300" alt="城市切片影像单元封面" loading="lazy">
+            <span class="card-type">影像短片</span>
+          </div>
+          <div class="card-body">
+            <h3>城市切片</h3>
+            <div class="look">每集 12 分钟，一个城市里的一件小事：便利店夜班、末班地铁、装修队午休。第 6 期拍的是外卖员与修车铺老板，结尾没有台词，靠环境音收束。</div>
+            <div class="tags"><span>纪录式短片</span><span>都市生活</span><span>单元剧</span></div>
+            <div class="card-meta"><b>9.0</b><span>第 6 期已上线 · 11-25</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/duanpian-yuyan18/400/300" width="400" height="300" alt="第七种天气科幻短篇合集封面" loading="lazy">
+            <span class="card-type">科幻寓言</span>
+          </div>
+          <div class="card-body">
+            <h3>第七种天气</h3>
+            <div class="look">五篇设定在近未来的短篇，共同主题是气候管理技术失控。每篇两千字左右，设定简洁，结尾留白多。第三篇《室内降雨》被讨论最多。</div>
+            <div class="tags"><span>近未来</span><span>气候设定</span><span>思想实验</span></div>
+            <div class="card-meta"><b>8.6</b><span>全 5 篇完结 · 11-18</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/duanpian-nvxing31/400/300" width="400" height="300" alt="她们在午后离开短篇合集封面" loading="lazy">
+            <span class="card-type">女性书写</span>
+          </div>
+          <div class="card-body">
+            <h3>她们在午后离开</h3>
+            <div class="look">八篇写母女、闺蜜、同事关系的短篇，时间多集中在午后这一模糊时段。第二篇《晾衣绳》只写了一个下午的家务，却把三代人的隔阂写透。</div>
+            <div class="tags"><span>女性视角</span><span>家庭叙事</span><span>日常细节</span></div>
+            <div class="card-meta"><b>9.2</b><span>全 8 篇完结 · 11-20</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/duanpian-duanju44/400/300" width="400" height="300" alt="四楼二号短剧单元封面" loading="lazy">
+            <span class="card-type">短剧单元</span>
+          </div>
+          <div class="card-body">
+            <h3>四楼二号</h3>
+            <div class="look">四集短剧，每集 15 分钟，讲一栋老楼里四户人家的同一天。四个视角互相补位，看完第二集再回头看第一集会发现问题。</div>
+            <div class="tags"><span>群像短剧</span><span>多视角</span><span>邻里题材</span></div>
+            <div class="card-meta"><b>8.7</b><span>全 4 集完结 · 11-15</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/duanpian-shiyan09/400/300" width="400" height="300" alt="格式错误类型实验短篇封面" loading="lazy">
+            <span class="card-type">类型实验</span>
+          </div>
+          <div class="card-body">
+            <h3>格式错误</h3>
+            <div class="look">六篇在形式上做文章的短篇：说明书体、账单体、聊天记录体、监控日志体。形式本身就是内容，读的时候需要留意排版细节。</div>
+            <div class="tags"><span>形式实验</span><span>非虚构笔法</span><span>文本游戏</span></div>
+            <div class="card-meta"><b>8.4</b><span>全 6 篇完结 · 11-11</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/duanpian-yijie27/400/300" width="400" height="300" alt="译介短篇集潮汐表封面" loading="lazy">
+            <span class="card-type">译介短篇</span>
+          </div>
+          <div class="card-body">
+            <h3>潮汐表</h3>
+            <div class="look">收录八篇近年译介的海外短篇，主题围绕岛屿与离别。译者附了简短的译后记，说明处理方言与双关时的取舍，对写作的人有参考价值。</div>
+            <div class="tags"><span>海外短篇</span><span>译者手记</span><span>岛屿题材</span></div>
+            <div class="card-meta"><b>8.9</b><span>全 8 篇完结 · 11-08</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/duanpian-qingshao16/400/300" width="400" height="300" alt="操场边的十七分钟青少年短篇封面" loading="lazy">
+            <span class="card-type">青少年向</span>
+          </div>
+          <div class="card-body">
+            <h3>操场边的十七分钟</h3>
+            <div class="look">五篇写中学课间与放学路上发生的事，篇幅都在三千字以内。没有说教，人物也不刻意讨喜，适合初中到高中阶段读者。</div>
+            <div class="tags"><span>校园题材</span><span>成长片段</span><span>短篇幅</span></div>
+            <div class="card-meta"><b>8.3</b><span>全 5 篇完结 · 11-05</span></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 3 最新更新 -->
+    <section class="block" id="updates">
+      <div class="block-head">
+        <h2>最新更新与动态</h2>
+        <p class="lead">11 月 25 日前后的条目变动</p>
+      </div>
+      <div class="updates">
+        <div class="update-row">
+          <span class="time">今天 09:40</span>
+          <div class="u-main"><b>《雪线以南》</b><span>新增第 7 篇《封路第三天》，写镇上停电后的一夜。</span></div>
+          <span class="u-tag">新增篇目</span>
+        </div>
+        <div class="update-row">
+          <span class="time">今天 08:15</span>
+          <div class="u-main"><b>《城市切片》</b><span>第 6 期《修车铺的午休》上线，片长 12 分 40 秒。</span></div>
+          <span class="u-tag">影像上线</span>
+        </div>
+        <div class="update-row">
+          <span class="time">昨天 21:10</span>
+          <div class="u-main"><b>《午夜信箱》</b><span>全 6 篇完结，终篇《第六封信》补入前五篇的伏笔索引。</span></div>
+          <span class="u-tag">完结</span>
+        </div>
+        <div class="update-row">
+          <span class="time">昨天 16:32</span>
+          <div class="u-main"><b>「悬疑推理」分类</b><span>新增子标签“短篇连作”，已归入 14 部作品。</span></div>
+          <span class="u-tag">分类调整</span>
+        </div>
+        <div class="update-row">
+          <span class="time">11 月 23 日</span>
+          <div class="u-main"><b>《第七种天气》</b><span>第三篇《室内降雨》补充作者创作谈，约 1200 字。</span></div>
+          <span class="u-tag">内容补充</span>
+        </div>
+        <div class="update-row">
+          <span class="time">11 月 22 日</span>
+          <div class="u-main"><b>《她们在午后离开》</b><span>评分从 9.0 调整为 9.2，评论数突破 320 条。</span></div>
+          <span class="u-tag">评分变动</span>
+        </div>
+        <div class="update-row">
+          <span class="time">11 月 20 日</span>
+          <div class="u-main"><b>《四楼二号》</b><span>第四集上线，四视角完整闭合。</span></div>
+          <span class="u-tag">短剧更新</span>
+        </div>
+        <div class="update-row">
+          <span class="time">11 月 18 日</span>
+          <div class="u-main"><b>《潮汐表》</b><span>新增译者对谈，讨论岛屿题材中的方言处理。</span></div>
+          <span class="u-tag">新增对谈</span>
+        </div>
+        <div class="update-row">
+          <span class="time">11 月 15 日</span>
+          <div class="u-main"><b>《格式错误》</b><span>第六篇《监控日志》修订排版，修正三处时间标注。</span></div>
+          <span class="u-tag">修订</span>
+        </div>
+        <div class="update-row">
+          <span class="time">11 月 12 日</span>
+          <div class="u-main"><b>「影像短片」栏目</b><span>新增按片长筛选：8 分钟以内、8—15 分钟、15—25 分钟。</span></div>
+          <span class="u-tag">功能上线</span>
+        </div>
+        <div class="update-row">
+          <span class="time">11 月 10 日</span>
+          <div class="u-main"><b>《操场边的十七分钟》</b><span>第三篇《放学路上》入选本周编辑推荐。</span></div>
+          <span class="u-tag">编辑推荐</span>
+        </div>
+        <div class="update-row">
+          <span class="time">11 月 05 日</span>
+          <div class="u-main"><b>「译介短篇」分类</b><span>新增 4 部作品，全部附译者手记。</span></div>
+          <span class="u-tag">分类扩充</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 分类入口 -->
+    <section class="block" id="categories">
+      <div class="block-head">
+        <h2>分类入口</h2>
+        <p class="lead">按类型找合集，每类都有可读的具体条目</p>
+      </div>
+      <div class="cats">
+        <a class="cat" href="/#featured"><b>悬疑推理</b><span>谜题结构、短篇连作、公平推理</span></a>
+        <a class="cat" href="/#featured"><b>都市切片</b><span>通勤、租房、夜班等具体场景</span></a>
+        <a class="cat" href="/#featured"><b>科幻寓言</b><span>近未来设定、思想实验、留白结尾</span></a>
+        <a class="cat" href="/#featured"><b>乡土记忆</b><span>小镇、方言、家庭关系叙事</span></a>
+        <a class="cat" href="/#featured"><b>女性书写</b><span>母女、同事、日常细节与语言质地</span></a>
+        <a class="cat" href="/#featured"><b>影像短片</b><span>8—25 分钟，纪录式与剧情式</span></a>
+        <a class="cat" href="/#featured"><b>短剧单元</b><span>三到五集，多视角与群像结构</span></a>
+        <a class="cat" href="/#featured"><b>类型实验</b><span>说明书体、账单体、日志体等形式</span></a>
+      </div>
+    </section>
+
+    <!-- 5 深度解析 -->
+    <section class="block" id="deep">
+      <div class="block-head">
+        <h2>深度解析：短篇合集的几种读法</h2>
+        <p class="lead">同是短篇，读法不同，收获差别很大</p>
+      </div>
+      <div class="deep">
+        <h3>单篇独立与短篇连作的区别</h3>
+        <p>
+          短篇合集大致分两类。一类是<strong>单篇独立</strong>：每篇自成一体，人物、地点、时间都不共用，读者可以从任意一篇开始，跳过中间几篇也不影响理解。
+          《雪线以南》《第七种天气》都属于这一类，适合碎片时间随手翻开。
+          另一类是<strong>短篇连作</strong>：各篇共享人物或背景，甚至共享一条隐藏线索，必须按顺序读才能完整接收信息。
+          《午夜信箱》是典型例子——前五篇看似各自成案，第六篇才把散落的细节收回，如果打乱顺序，反转的力度会削弱一半。
+        </p>
+        <p>
+          判断的方法很简单：看目录页有没有标注“建议按顺序阅读”，或者看首篇是否交代了贯穿全书的人物关系。
+          如果合集由同一位作者写成且人物姓名重复出现，大概率是连作结构，这时从第一篇开始读是最稳妥的选择。
+        </p>
+
+        <h3>篇幅与叙事密度的关系</h3>
+        <p>
+          短篇的篇幅直接决定了它能承载多少信息。三千字以内的作品通常只处理一个场景、一个转折，人物背景靠对话暗示；
+          五千到八千字则有空间铺垫两层因果关系，可以容纳一次误导和一次揭晓。
+          影像短片同理，8 分钟的片子一般只讲一件事，15 分钟以上才可能安排次要人物。
+        </p>
+        <ul>
+          <li><strong>3000 字以内</strong>：适合通勤、排队时读，读完不需要回味，情绪停留在结尾那一刻。</li>
+          <li><strong>3000—8000 字</strong>：适合睡前整块时间，能完整经历一次结构上的起承转合。</li>
+          <li><strong>8—15 分钟短片</strong>：适合午休观看，节奏紧凑，结尾常有反转。</li>
+          <li><strong>15—25 分钟短片</strong>：适合晚上观看，人物关系更复杂，需要一点注意力。</li>
+        </ul>
+
+        <h3>判断一部短篇合集是否值得读的三个维度</h3>
+        <p>
+          第一看<strong>组织逻辑是否清晰</strong>。好的合集有一条明确的收拢线——可能是地域、可能是主题、也可能是同一位作者的不同阶段。
+          如果只是把不相干的作品拼在一起，读完很难形成整体印象。
+          第二看<strong>篇目之间的落差</strong>。合集里有一两篇特别出彩是正常的，但如果半数篇目质量平平，说明选编标准不够严格。
+          第三看<strong>是否提供读后信息</strong>。译者手记、作者创作谈、篇末索引这些附加内容，往往决定了你能否从“读完”走到“读懂”。
+          《潮汐表》的译者手记就是一个正面例子，它解释了方言处理的具体取舍，让读者看到翻译层面的判断。
+        </p>
+        <div class="pullquote">
+          短篇的价值不在长度，而在结尾之后还留下多少东西——一句没说出口的话、一个没解释清楚的动机，往往比完整的结局更耐琢磨。
+        </div>
+
+        <h3>悬疑短篇与都市短篇的评判差异</h3>
+        <p>
+          悬疑推理短篇讲究<strong>信息的公平性</strong>：所有破案线索必须在揭晓前已经呈现给读者，反转不能依赖作者临时补充的新信息。
+          《午夜信箱》之所以评分稳定，是因为每一封信里的细节都能在后续被验证，读者回看时能找到自己漏掉的地方。
+          都市短篇的评判标准则完全不同，它更看重<strong>细节的真实度</strong>——便利店夜班的交接流程、末班地铁的报站方式、装修队午休时吃什么，
+          这些具体的生活纹理决定了作品是否站得住。用悬疑的标准去要求都市短篇，会觉得它“没有情节”；
+          反过来用都市的标准看悬疑短篇，又会觉得人物单薄。类型不同，尺子也不同。
+        </p>
+
+        <h3>影像短片与文字短篇的接收差异</h3>
+        <p>
+          文字短篇可以随时停下、回看上一段，节奏由读者掌握；影像短片则按固定时长推进，错过一个画面可能就错过一个关键信息。
+          这也是为什么不少影像短片会刻意放慢开头——给观众一个进入状态的时间。
+          《城市切片》第 6 期结尾没有台词，只用环境音收束，在文字里这种处理需要一整段描写，在影像里只需要十几秒。
+          两种媒介各有优势，选择时可以先问自己：现在是想主动控制节奏，还是想被带着走一段。
+        </p>
+      </div>
+    </section>
+
+    <!-- 6 体验指南 -->
+    <section class="block" id="guide">
+      <div class="block-head">
+        <h2>体验指南：先读什么，怎么判断</h2>
+        <p class="lead">按状态和时长安排阅读顺序</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <b>第一步：确定你现在的可用时间</b>
+          <p>十分钟以内选三千字短篇或 8 分钟短片；半小时左右选五千到八千字的中篇短篇；整晚有空再考虑 15 分钟以上的短片与四集短剧。时长不匹配，再好的作品也读不进去。</p>
+        </div>
+        <div class="step">
+          <b>第二步：按类型缩小范围</b>
+          <p>想动脑选悬疑推理，想看生活细节选都市切片，想留一个思考题选科幻寓言。类型决定了你需要投入的注意力程度，先定类型再挑具体合集，比盲选效率高得多。</p>
+        </div>
+        <div class="step">
+          <b>第三步：看首篇决定是否继续</b>
+          <p>合集的选编标准通常在第一篇就能体现。读第一篇时留意两点：语言是否让你愿意继续读下去，结尾是否给了你一点意外。两点都满足，整套读下去大概率不会失望。</p>
+        </div>
+        <div class="step">
+          <b>第四步：连作结构务必按顺序</b>
+          <p>如果目录标注了顺序建议，或者首篇出现了贯穿人物，就从第一篇开始读。《午夜信箱》这类作品打乱顺序会损失核心体验，跳读等于放弃了作者埋好的结构。</p>
+        </div>
+        <div class="step">
+          <b>第五步：读完看附加内容再下判断</b>
+          <p>译者手记、创作谈、篇末索引能解释你在阅读时感到的困惑。很多短篇的“看不懂”其实是信息没接上，附加内容常常一两句话就能补上这个缺口。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7 FAQ -->
+    <section class="block" id="faq">
+      <div class="block-head">
+        <h2>常见问答</h2>
+        <p class="lead">关于短篇合集的六个具体问题</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>第一次接触短篇合集，从哪一部开始比较好？</summary>
+          <p>建议从《雪线以南》或《操场边的十七分钟》开始。前者七篇独立，篇幅适中，语言不绕；后者每篇三千字以内，读起来没有压力。如果偏好推理，可以从《午夜信箱》第一篇入手，它单篇也能成立，不读完全书也能获得完整的阅读体验。</p>
+        </details>
+        <details>
+          <summary>短篇连作和普通短篇集有什么区别？</summary>
+          <p>短篇连作各篇共享人物、背景或隐藏线索，必须按顺序读才能完整接收信息，比如《午夜信箱》。普通短篇集每篇独立，可以任意跳读，比如《第七种天气》。判断方法看目录有没有顺序建议，或看首篇是否交代贯穿全书的人物关系。</p>
+        </details>
+        <details>
+          <summary>悬疑推理短篇一般多久更新一篇？</summary>
+          <p>没有统一标准。单篇独立型合集通常一次放出全部篇目，比如《午夜信箱》全 6 篇一次性完结；连载型合集一般每周一到两篇，个别作者会集中在一个月内更新完。查看条目页的更新记录可以确认具体节奏。</p>
+        </details>
+        <details>
+          <summary>影像短片和文字短篇，同样题材读起来差别在哪？</summary>
+          <p>主要差别在节奏控制权。文字短篇由读者决定停顿和回看，适合需要反复琢磨的细节；影像短片按固定时长推进，氛围和声音信息更直接，但错过一个画面就错过一个信息。想主动控制节奏选文字，想被带着进入状态选影像。</p>
+        </details>
+        <details>
+          <summary>怎么判断一部短篇合集值不值得花时间？</summary>
+          <p>看三点：合集有没有明确的组织逻辑，篇目之间质量落差是否过大，是否附有译者手记或创作谈这类读后信息。三点都满足，投入时间的回报通常比较稳定。另外可以先读首篇，结尾能否带来一点意外是很直接的判断依据。</p>
+        </details>
+        <details>
+          <summary>科幻寓言类短篇的评判标准通常是什么？</summary>
+          <p>重点看设定的自洽程度和结尾的留白质量。好的科幻寓言用一个简洁设定推出一个值得思考的问题，不靠解释设定本身来支撑篇幅。《第七种天气》第三篇《室内降雨》被讨论最多，就是因为设定简单但结尾提出了一个不容易回答的问题。</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- 8 用户评论 -->
+    <section class="block" id="comments">
+      <div class="block-head">
+        <h2>读者评论</h2>
+        <p class="lead">16 条来自具体条目的读后反馈</p>
+      </div>
+      <div class="comments">
+        <div class="cmt">
+          <div class="cmt-top"><span class="avatar" style="background:#b23a2e">林</span><b>林间小路</b><time>11-25</time></div>
+          <p>《雪线以南》第七篇《封路第三天》写得最好，停电那一段几乎没有情节，但读的时候一直不敢快进。</p>
+        </div>
+        <div class="cmt">
+          <div class="cmt-top"><span class="avatar" style="background:#2f6b5e">陈</span><b>陈皮不加糖</b><time>11-25</time></div>
+          <p>《午夜信箱》终篇把前五篇串起来了，回头翻了第二封和第四封，确实埋了东西。这种连作结构值得按顺序读。</p>
+        </div>
+        <div class="cmt">
+          <div class="cmt-top"><span class="avatar" style="background:#7a5c2e">周</span><b>周日下午</b><time>11-24</time></div>
+          <p>《城市切片》第 6 期结尾没有台词，环境音处理得很好。12 分钟刚好，再长可能就拖了。</p>
+        </div>
+        <div class="cmt">
+          <div class="cmt-top"><span class="avatar" style="background:#4a4a6a">许</span><b>许愿不灵</b><time>11-24</time></div>
+          <p>《第七种天气》第三篇《室内降雨》看完愣了会儿，设定不复杂，但结尾那个问题不太好回答。</p>
+        </div>
+        <div class="cmt">
+          <div class="cmt-top"><span class="avatar" style="background:#8a3d5a">何</span><b>何夜无月</b><time>11-23</time></div>
+          <p>《她们在午后离开》第二篇《晾衣绳》写家务写得很细，三代人的隔阂没明说，但能感觉到。</p>
+        </div>
+        <div class="cmt">
+          <div class="cmt-top"><span class="avatar" style="background:#2f5b6b">吴</span><b>吴钩霜雪</b><time>11-23</time></div>
+          <p>《四楼二号》四集看完，第二集再回看第一集确实有收获。多视角结构做得比较扎实，就是第三集节奏稍慢。</p>
+        </div>
+        <div class="cmt">
+          <div class="cmt-top"><span class="avatar" style="background:#6b2f2f">郑</span><b>郑在读书</b><time>11-22</time></div>
+          <p>《格式错误》里说明书体那篇最有意思，账单体那篇读起来有点吃力，形式感过了反而影响理解。</p>
+        </div>
+        <div class="cmt">
+          <div class="cmt-top"><span class="avatar" style="background:#3a6b4a">孙</span><b>孙山之外</b><time>11-22</time></div>
+          <p>《潮汐表》的译者手记值得单独看一遍，讲方言处理那部分对写东西的人有参考价值。</p>
+        </div>
+        <div class="cmt">
+          <div class="cmt-top"><span class="avatar" style="background:#8a6b2f">李</span><b>李子树下</b><time>11-21</time></div>
+          <p>《操场边的十七分钟》第三篇《放学路上》不错，没有说教，人物也不刻意讨喜，读着舒服。</p>
+        </div>
+        <div class="cmt">
+          <div class="cmt-top"><span class="avatar" style="background:#5a3a7a">王</span><b>王不留行</b><time>11-21</time></div>
+          <p>《雪线以南》前两篇有点慢热，读到第四篇才进入状态。方言对白需要一点适应时间。</p>
+        </div>
+        <div class="cmt">
+          <div class="cmt-top"><span class="avatar" style="background:#2f6b6b">冯</span><b>冯虚御风</b><time>11-20</time></div>
+          <p>《午夜信箱》第五篇的反转我能猜到，但终篇把线索收拢的方式还是让人服气，公平性做得好。</p>
+        </div>
+        <div class="cmt">
+          <div class="cmt-top"><span class="avatar" style="background:#7a3a3a">沈</span><b>沈园旧事</b><time>11-20</time></div>
+          <p>《她们在午后离开》整体质量很稳，八篇里没有明显拉胯的，这种选编标准不多见。</p>
+        </div>
+        <div class="cmt">
+          <div class="cmt-top"><span class="avatar" style="background:#3a4a6b">邓</span><b>邓林逐日</b><time>11-19</time></div>
+          <p>《城市切片》前几期偏纪录，第 6 期开始有点剧情化，两种风格我都喜欢，但希望别太偏向剧情。</p>
+        </div>
+        <div class="cmt">
+          <div class="cmt-top"><span class="avatar" style="background:#6b5a2f">曹</span><b>曹衣出水</b><time>11-19</time></div>
+          <p>《第七种天气》五篇里第二篇设定最简洁，但我觉得结尾处理得最仓促，个人看法。</p>
+        </div>
+        <div class="cmt">
+          <div class="cmt-top"><span class="avatar" style="background:#3a6b3a">韩</span><b>韩陵片石</b><time>11-18</time></div>
+          <p>《格式错误》适合对照着读，形式本身就是内容，但排版错一处就会影响理解，修订得及时。</p>
+        </div>
+        <div class="cmt">
+          <div class="cmt-top"><span class="avatar" style="background:#6b3a5a">柳</span><b>柳暗花明</b><time>11-17</time></div>
+          <p>《四楼二号》第三集节奏确实慢了点，但第四集收得干净，四视角闭合那一下有惊喜。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 相关资讯 -->
+    <section class="block" id="news">
+      <div class="block-head">
+        <h2>相关资讯</h2>
+        <p class="lead">短篇与短片领域的具体动态</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/duanpian-news01/600/400" width="600" height="400" alt="雪线以南第七篇上线资讯配图" loading="lazy">
+          <div>
+            <h3>《雪线以南》补入第七篇《封路第三天》</h3>
+            <p>新篇写高原小镇停电后的一夜，延续方言对白与克制叙述，全篇约 4200 字。</p>
+            <time>2026-11-25</time>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/duanpian-news02/600/400" width="600" height="400" alt="城市切片第六期上线资讯配图" loading="lazy">
+          <div>
+            <h3>《城市切片》第 6 期《修车铺的午休》上线</h3>
+            <p>片长 12 分 40 秒，延续纪录式拍法，结尾以环境音收束，无台词。</p>
+            <time>2026-11-25</time>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/duanpian-news03/600/400" width="600" height="400" alt="午夜信箱全六篇完结资讯配图" loading="lazy">
+          <div>
+            <h3>《午夜信箱》全 6 篇完结，终篇附伏笔索引</h3>
+            <p>第六封《第六封信》回收前五篇细节，作者在篇末列出 11 处对应线索位置。</p>
+            <time>2026-11-24</time>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/duanpian-news04/600/400" width="600" height="400" alt="悬疑推理分类新增短篇连作标签配图" loading="lazy">
+          <div>
+            <h3>「悬疑推理」新增“短篇连作”子标签</h3>
+            <p>已归入 14 部作品，方便读者区分单篇独立与共享人物的连作结构。</p>
+            <time>2026-11-24</time>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/duanpian-news05/600/400" width="600" height="400" alt="第七种天气作者创作谈配图" loading="lazy">
+          <div>
+            <h3>《第七种天气》第三篇补入作者创作谈</h3>
+            <p>约 1200 字，作者说明《室内降雨》的设定来源与结尾留白的具体考虑。</p>
+            <time>2026-11-23</time>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/duanpian-news06/600/400" width="600" height="400" alt="影像短片按片长筛选功能上线配图" loading="lazy">
+          <div>
+            <h3>影像短片栏目上线按片长筛选</h3>
+            <p>新增 8 分钟以内、8—15 分钟、15—25 分钟三档，覆盖全部 35 部短片。</p>
+            <time>2026-11-12</time>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 10 相关推荐 -->
+    <section class="block" id="related">
+      <div class="block-head">
+        <h2>相关推荐</h2>
+        <p class="lead">延伸方向与可继续追踪的线索</p>
+      </div>
+      <div class="rel-tags">
+        <a href="/#featured">短篇连作结构</a>
+        <a href="/#featured">方言对白短篇</a>
+        <a href="/#featured">说明书体实验</a>
+        <a href="/#featured">岛屿与离别题材</a>
+        <a href="/#featured">多视角短剧单元</a>
+        <a href="/#featured">译者手记与方言处理</a>
+        <a href="/#featured">气候设定思想实验</a>
+        <a href="/#featured">校园课间片段</a>
+      </div>
+    </section>
+
+    <!-- 11 补充板块：榜单 + 时间线 -->
+    <section class="block" id="board">
+      <div class="block-head">
+        <h2>热门榜单与条目时间线</h2>
+        <p class="lead">本月讨论度与近期上线记录</p>
+      </div>
+      <div class="two-col">
+        <div class="rank">
+          <ul>
+            <li><span class="no">01</span><span class="r-name">她们在午后离开</span><span class="r-val">9.2 · 320 条评论</span></li>
+            <li><span class="no">02</span><span class="r-name">雪线以南</span><span class="r-val">9.1 · 288 条评论</span></li>
+            <li><span class="no">03</span><span class="r-name">城市切片</span><span class="r-val">9.0 · 264 条评论</span></li>
+            <li><span class="no">04</span><span class="r-name">潮汐表</span><span class="r-val">8.9 · 197 条评论</span></li>
+            <li><span class="no">05</span><span class="r-name">午夜信箱</span><span class="r-val">8.8 · 241 条评论</span></li>
+            <li><span class="no">06</span><span class="r-name">四楼二号</span><span class="r-val">8.7 · 163 条评论</span></li>
+            <li><span class="no">07</span><span class="r-name">第七种天气</span><span class="r-val">8.6 · 152 条评论</span></li>
+            <li><span class="no">08</span><span class="r-name">格式错误</span><span class="r-val">8.4 · 118 条评论</span></li>
+          </ul>
+        </div>
+        <div class="timeline">
+          <ul>
+            <li><span class="t-dot"></span><span class="t-body"><b>11 月 25 日 · 雪线以南第七篇上线</b><span>《封路第三天》约 4200 字</span></span></li>
+            <li><span class="t-dot"></span><span class="t-body"><b>11 月 25 日 · 城市切片第 6 期</b><span>《修车铺的午休》12 分 40 秒</span></span></li>
+            <li><span class="t-dot"></span><span class="t-body"><b>11 月 24 日 · 午夜信箱完结</b><span>全 6 篇，附伏笔索引</span></span></li>
+            <li><span class="t-dot"></span><span class="t-body"><b>11 月 22 日 · 她们在午后离开评分调整</b><span>9.0 → 9.2</span></span></li>
+            <li><span class="t-dot"></span><span class="t-body"><b>11 月 20 日 · 四楼二号第四集</b><span>四视角完整闭合</span></span></li>
+            <li><span class="t-dot"></span><span class="t-body"><b>11 月 18 日 · 潮汐表译者对谈</b><span>讨论岛屿题材方言处理</span></span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<!-- 页尾 -->
+<footer class="site">
+  <div class="foot-in">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <div class="brand">
+          <svg class="brand-mark" viewBox="0 0 40 40" role="img" aria-label="短篇合集图形标志">
+            <rect x="3" y="7" width="12" height="26" rx="2" fill="#b23a2e"/>
+            <rect x="17" y="11" width="10" height="22" rx="2" fill="#e8b04b"/>
+            <rect x="29" y="5" width="8" height="28" rx="2" fill="#2f6b5e"/>
+            <path d="M3 33h34" stroke="#8f8a96" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <span class="brand-txt">
+            <strong>短篇合集</strong>
+            <span>Short Fiction Archive</span>
+          </span>
+        </div>
+        <p>整理短篇小说、短剧单元与影像短片的合集条目，按类型、篇幅与叙事密度分类，提供阅读顺序与判断依据。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容类型</h4>
+        <a href="/#categories">悬疑推理</a>
+        <a href="/#categories">都市切片</a>
+        <a href="/#categories">科幻寓言</a>
+        <a href="/#categories">乡土记忆</a>
+        <a href="/#categories">女性书写</a>
+      </div>
+      <div class="foot-col">
+        <h4>媒介形态</h4>
+        <a href="/#featured">短篇小说</a>
+        <a href="/#featured">影像短片</a>
+        <a href="/#featured">短剧单元</a>
+        <a href="/#featured">类型实验</a>
+        <a href="/#featured">译介短篇</a>
+      </div>
+      <div class="foot-col">
+        <h4>阅读参考</h4>
+        <a href="/#deep">深度解析</a>
+        <a href="/#guide">体验指南</a>
+        <a href="/#faq">常见问答</a>
+        <a href="/#board">热门榜单</a>
+        <a href="/#news">相关资讯</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>条目评分与热度为示例信息，用于展示内容结构。内容以实际作品为准。</span>
+      <span>© 2026 短篇合集 · 内容整理与展示</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // 搜索式本地筛选：页头无搜索框，此处仅处理 FAQ 键盘可访问性与锚点平滑偏移已由 CSS 完成
+  var details = document.querySelectorAll('details');
+  details.forEach(function(d){
+    d.addEventListener('toggle', function(){
+      if(d.open){
+        details.forEach(function(o){ if(o!==d) o.open=false; });
+      }
+    });
+  });
+})();
+</script>
+</body>
+          </html>
